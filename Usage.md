@@ -1,17 +1,17 @@
-### Usage
+## Usage
 Here's a simple example to get you started, demonstrating how to set up a route and handle it through a controller:
 
+### Routes
 **Define a Route in routes.php:**
+
 ```
 $router->get('users', 'UserController', 'getAllUsers');
 ```
 
-**Define a Route in routes.php:**
-```
-$router->get('users', 'UserController', 'getAllUsers');
-```
+### Controller
 
 **Implement the Controller Method:In UserController.php:**
+
 ```
 public function getAllUsers($request, $response) {
     try {
@@ -23,14 +23,16 @@ public function getAllUsers($request, $response) {
 }
 ```
 
+### Model
 **Implement the Model Method:In UserModel.php:**
+
 ```
 public function getAll() {
     // Assume $db is your database connection
     return $db->query("SELECT * FROM users")->fetchAll(PDO::FETCH_ASSOC);
 }
 ```
-
+### Environment File
 **Define Environment File**
 
 In LeanPHP, configuring your environment is straightforward. You simply specify which environment file to load in `index.php`:
