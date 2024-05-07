@@ -1,4 +1,4 @@
-# What is LeanPHP?
+## What is LeanPHP?
 
 <p align="center">
   <a href="https://yourprojectwebsite.com" target="_blank">
