@@ -1,8 +1,4 @@
-### Prerequisites
-
-- PHP 7.4 or higher
-
-### Installation
+## Installation
 
 You can start using LeanPHP with just a few simple steps, no package manager or complex setup required:
 
@@ -21,3 +17,7 @@ Run your PHP server:Navigate to the LeanPHP directory and start your PHP server:
    git clone https://github.com/yourusername/LeanPHP.git
    cd LeanPHP
 ```
+
+## Prerequisites
+
+- PHP 7.4 or higher
