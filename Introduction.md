@@ -1,4 +1,4 @@
-# LeanPHP Micro Framework
+# What is LeanPHP?
 
 <p align="center">
   <a href="https://yourprojectwebsite.com" target="_blank">
@@ -6,18 +6,18 @@
   </a>
 </p>
 
-LeanPHP is a lightweight, PHP-based micro-framework designed to accelerate the development of minimum viable products (MVPs) for startups and tech enterprises. It aligns with agile and lean startup methodologies, allowing for rapid development and deployment with minimal costs.
+[Leanphp](https://leanphp.io) is a lightweight, PHP-based **micro-framework** designed to accelerate the development of _*** minimum viable products (MVPs) for startups**_ and tech enterprises. It aligns with agile and lean startup methodologies, allowing for rapid development and deployment with minimal costs.
 
-![License](https://img.shields.io/github/license/yourusername/LeanPHP)
-![GitHub stars](https://img.shields.io/github/stars/yourusername/LeanPHP?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/LeanPHP?style=social)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/LeanPHP)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/yourusername/LeanPHP)
-![Twitter Follow](https://img.shields.io/twitter/follow/yourtwitter?style=social)
+![License](https://img.shields.io/github/license/leanphp-projects/LeanPHP)
+![GitHub stars](https://img.shields.io/github/stars/leanphp-projects/LeanPHP?style=social)
+![GitHub forks](https://img.shields.io/github/forks/leanphp-projects/LeanPHP?style=social)
+![GitHub issues](https://img.shields.io/github/issues/leanphp-projects/LeanPHP)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/leanphp-projects/LeanPHP)
+![Twitter Follow](https://img.shields.io/twitter/follow/leanphp?style=social)
 
 ## Key Features
 
-The term "Lean PHP" typically refers to how lean principles can be applied to the PHP programming language in software development. Lean is centered around reducing waste and maximizing value, which can be implemented in software development in various ways. Lean principles generally include the following concepts:
+The term "**LeanPHP**" typically refers to how lean principles can be applied to the PHP programming language in software development. Lean is centered around reducing waste and maximizing value, which can be implemented in software development in various ways. Lean principles generally include the following concepts:
 
 - **Agile Compatibility**: Supports continuous integration and continuous deployment (CI/CD) practices.
 - **Lean Startup Ready**: "Download, run, and develop" model for frequent product releases.
@@ -35,9 +35,9 @@ Lean PHP might also involve techniques like developing a minimum viable product 
 
 ## Support Us
 
-We love our contributors and supporters! If you'd like to contribute financially, please visit our [GitHub Sponsors](https://github.com/sponsors/yourusername) page or our [Patreon](https://patreon.com/yourusername).
+We love our contributors and supporters! If you'd like to contribute financially, please visit our [GitHub Sponsors](https://github.com/sponsors/leanphp) page or our [Patreon](https://patreon.com/leanphp).
 
-Alternatively, you can make a one-time donation via [Buy Me a Coffee](https://www.buymeacoffee.com/yourusername).
+Alternatively, you can make a one-time donation via [Buy Me a Coffee](https://www.buymeacoffee.com/leanphp).
 
 ## Who's Using LeanPHP?
 
@@ -51,5 +51,5 @@ We are proud to see LeanPHP in action in such varied industries!
 
 ## Join Our Community
 
-- **Twitter**: Follow us on [Twitter](https://twitter.com/yourtwitter)
-- **Discord**: Join our [Discord](https://discord.gg/yourinvite) community to chat with the developers and other users.
+- **Twitter**: Follow us on [Twitter](https://twitter.com/leanphp)
+- **Discord**: Join our [Discord](https://discord.gg/leanphp) community to chat with the developers and other users.
